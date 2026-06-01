@@ -2,7 +2,7 @@ export const storeData = {
   name: 'SANT',
   nameEn: 'SANT',
   catchcopy: '金沢の路地裏に佇むカフェ',
-  description: '落ち着いた空間で、ゆっくりカフェ時間を過ごしたい方におすすめです。',
+  description: 'ひとりでゆっくり過ごしたい時や、金沢散策の休憩にもぴったり。\nスパイスの香りを感じながら、穏やかな時間を。',
   address: '',
   addressMapQuery: 'SANT 金沢',
   googleMapsUrl: 'https://www.google.com/maps/place/SANT/@36.5571,136.6539711,17z/data=!3m1!4b1!4m6!3m5!1s0x5ff835004c0e8339:0x6c28e905f3241447!8m2!3d36.5570957!4d136.656546!16s%2Fg%2F11wwhz1610?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D',
